@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: 'Manrope', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #f6f1e9;
+    color: #231b15;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  html.dark body {
+    background-color: #14100d;
+    color: #f5efe6;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ivrqelo-shimmer,
+  .animate-ivrqelo-marquee,
+  .animate-ivrqelo-spin-slow {
+    animation: none !important;
+  }
+}
+
+@keyframes ivrqelo-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes ivrqelo-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes ivrqelo-spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-ivrqelo-shimmer {
+  background-size: 200% 100%;
+  animation: ivrqelo-shimmer 2.4s linear infinite;
+}
+
+.animate-ivrqelo-marquee {
+  animation: ivrqelo-marquee 22s linear infinite;
+}
+
+.animate-ivrqelo-spin-slow {
+  animation: ivrqelo-spin-slow 12s linear infinite;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  #resume-print-sheet,
+  #resume-print-sheet * {
+    visibility: visible !important;
+  }
+
+  #resume-print-sheet {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}

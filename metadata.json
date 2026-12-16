@@ -1,0 +1,6 @@
+{
+  "name": "Ivrqelo",
+  "description": "Ivrqelo — Your intelligent AI interview copilot for real-time call assistance, 74-language live translation, Gemini Live duplex voice mock interviews, Docs Analyzer, Gemini Career Coach, performance scorecards, and ATS resume building.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
