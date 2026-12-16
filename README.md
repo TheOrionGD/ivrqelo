@@ -8,18 +8,23 @@
     </td>
   </tr>
 </table>
+
 ---
 
 <p align="center">
   <img src="src/assets/images/hero_interview_candidate_1797136302193.jpg" alt="Ivrqelo — Project Banner" width="100%" />
 </p>
+
 ---
+
 <p align="center">
-  [![License](https://img.shields.io/badge/License-Unlicensed-C9A227?style=flat-square)](LICENSE)
-  [![Status](https://img.shields.io/badge/Status-Production%20Ready%20(Build%20Verified)-C0C0C0?style=flat-square)]()
-  [![Technology](https://img.shields.io/badge/Built%20With-React%2019%20%2B%20Express%20%2B%20Gemini%20API-D4AF77?style=flat-square)]()
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Unlicensed-C9A227?style=flat-square" alt="License" /></a>
+  <img src="https://img.shields.io/badge/Status-Production%20Ready%20(Build%20Verified)-C0C0C0?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Built%20With-React%2019%20%2B%20Express%20%2B%20Gemini%20API-D4AF77?style=flat-square" alt="Technology" />
 </p>
+
 ---
+
 <p align="center">
   <strong>A full-stack TypeScript & React interview preparation and real-time copilot platform powered by the Google Gemini API.</strong>
 </p>
